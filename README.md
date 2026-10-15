@@ -1,5 +1,5 @@
 # 💫 About Me:
-# Hi, I'm Divyam Pratap 👋<br><br>I am a Computer Science Post-Graduate focused on **DevOps, Cloud Architecture, and Cybersecurity**. <br>I build automated systems, secure web applications (Python/Laravel), and manage active server workflows directly through mobile environments like Linux/Unix/Termux. <br><br>Driven by tech that creates a meaningful impact. Let's connect! 🚀<br>
+# Hi, I'm Divyam 👋<br><br>I am a Computer Science Post-Graduate focused on **DevOps, Cloud Architecture, and Cybersecurity**. <br>I build automated systems, secure web applications (Python/Laravel), and manage active server workflows directly through mobile environments like Linux/Unix/Termux. <br><br>Driven by tech that creates a meaningful impact. Let's connect! 🚀<br>
 
 
 ## 🌐 Socials:
